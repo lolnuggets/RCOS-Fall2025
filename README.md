@@ -1,0 +1,4 @@
+- John Doe
+- ![Photo of me](picture.png)
+- 2027
+- Artificial Intelligence
